@@ -1,6 +1,6 @@
 &#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:252039,100:9D8050&height=230&section=header&text=ARCHIT%20KESARWANI&fontSize=48&fontColor=E8D5A5&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=13&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,50:252039,100:9D8050\&height=230\&section=header\&text=ARCHIT%20KESARWANI\&fontSize=48\&fontColor=E8D5A5\&fontAlignY=38\&desc=ENGINEERING%20IDEAS%20INTO%20REALITY\&descSize=13\&descAlignY=58)" width="100%" />
+    \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:252039,100:9D8050&height=230&section=header&text=ARCHIT%20KESARWANI&fontSize=48&fontColor=E8D5A5&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=13&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,50:252039,100:9D8050\&height=230\&section=header\&text=ARCHIT%20KESARWANI\&fontSize=48\&fontColor=E8D5A5\&fontAlignY=38\&desc=ENGINEERING%20IDEAS%20INTO%20REALITY\&descSize=13\&descAlignY=58)" width="100%" />
 
 ### ⚜️ PYTHON DEVELOPER · AI/ML ENTHUSIAST · BUILDER
 
@@ -78,13 +78,13 @@ A Python and MySQL-based queue management solution featuring:
 
 \<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=LuciferoMorningstar&show_icons=true&theme=tokyonight&hide_border=true&title_color=C9AD78&icon_color=C9AD78&text_color=B8B8C5](https://github-readme-stats.vercel.app/api?username=LuciferoMorningstar\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=C9AD78\&icon_color=C9AD78\&text_color=B8B8C5)" height="180" />
+    \<img src="[https://github-readme-stats.vercel.app/api?username=LuciferoMorningstar&show_icons=true&theme=tokyonight&hide_border=true&title_color=C9AD78&icon_color=C9AD78&text_color=B8B8C5](https://github-readme-stats.vercel.app/api?username=LuciferoMorningstar\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=C9AD78\&icon_color=C9AD78\&text_color=B8B8C5)" height="180" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuciferoMorningstar&layout=compact&theme=tokyonight&hide_border=true&title_color=C9AD78&text_color=B8B8C5](https://github-readme-stats.vercel.app/api/top-langs/?username=LuciferoMorningstar\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=C9AD78\&text_color=B8B8C5)" height="180" />
+    \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuciferoMorningstar&layout=compact&theme=tokyonight&hide_border=true&title_color=C9AD78&text_color=B8B8C5](https://github-readme-stats.vercel.app/api/top-langs/?username=LuciferoMorningstar\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=C9AD78\&text_color=B8B8C5)" height="180" />
 
-\<br/>
+  \<br/>
 
-\<img src="[https://streak-stats.demolab.com/?user=LuciferoMorningstar&theme=tokyonight&hide_border=true&ring=C9AD78&fire=C9AD78&currStreakLabel=C9AD78](https://streak-stats.demolab.com/?user=LuciferoMorningstar\&theme=tokyonight\&hide_border=true\&ring=C9AD78\&fire=C9AD78\&currStreakLabel=C9AD78)" width="70%" />
+    \<img src="[https://streak-stats.demolab.com/?user=LuciferoMorningstar&theme=tokyonight&hide_border=true&ring=C9AD78&fire=C9AD78&currStreakLabel=C9AD78](https://streak-stats.demolab.com/?user=LuciferoMorningstar\&theme=tokyonight\&hide_border=true\&ring=C9AD78\&fire=C9AD78\&currStreakLabel=C9AD78)" width="70%" />
 
 \</div>
 
@@ -104,9 +104,9 @@ A Python and MySQL-based queue management solution featuring:
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:9D8050,50:252039,100:080810&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:9D8050,50:252039,100:080810\&height=130\&section=footer)" width="100%" />
+    \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:9D8050,50:252039,100:080810&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:9D8050,50:252039,100:080810\&height=130\&section=footer)" width="100%" />
 
-\<sub>ARCHIT KESARWANI · CRAFTED WITH CURIOSITY\</sub>
+    \<sub>ARCHIT KESARWANI · CRAFTED WITH CURIOSITY\</sub>
 
 \</div>
 
