@@ -1,4 +1,5 @@
-&#x20;\<div align="center">
+&#x20;
+\<div align="center">
 
     \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:252039,100:9D8050&height=230&section=header&text=ARCHIT%20KESARWANI&fontSize=48&fontColor=E8D5A5&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=13&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,50:252039,100:9D8050\&height=230\&section=header\&text=ARCHIT%20KESARWANI\&fontSize=48\&fontColor=E8D5A5\&fontAlignY=38\&desc=ENGINEERING%20IDEAS%20INTO%20REALITY\&descSize=13\&descAlignY=58)" width="100%" />
 
